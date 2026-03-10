@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta name="description" content="Rishu Editz Gaming - YouTube gaming videos and edits">
+<meta name="keywords" content="gaming, youtube, gta, roblox, edits">
+<meta name="author" content="Rishu Editz">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rishu Editz Gaming</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:black;
+color:white;
+text-align:center;
+}
+
+/* BACKGROUND VIDEO */
+
+.video-bg{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-1;
+overflow:hidden;
+}
+
+.video-bg iframe{
+width:100%;
+height:100%;
+opacity:0.45;
+pointer-events:none;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:15px;
+background:rgba(0,0,0,0.7);
+padding:15px;
+}
+
+.logo{
+width:60px;
+border-radius:10px;
+}
+
+.title{
+font-size:28px;
+}
+
+/* PANEL */
+
+.panel{
+background:rgba(0,0,0,0.7);
+margin:20px auto;
+padding:20px;
+border-radius:12px;
+max-width:900px;
+}
+
+/* BIG VIDEO */
+
+#latestVideo iframe{
+width:100%;
+height:420px;
+border-radius:10px;
+}
+
+/* OTHER VIDEOS */
+
+#videoGrid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+
+#videoGrid iframe{
+width:100%;
+height:200px;
+border-radius:10px;
+}
+
+/* COUNTER */
+
+.subCounter{
+font-size:28px;
+margin:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="video-bg">
+
+<iframe src="https://player.cloudinary.com/embed/?cloud_name=dzqt11nh2&public_id=PixVerse_V5.6_Image_Text_360P_A_cinematic_10se_xjbsxu&profile=cld-looping"></iframe>
+
+</div>
+
+<header>
+
+<img src="logo.png" class="logo">
+
+<div class="title">🎮 Rishu Editz Gaming</div>
+
+</header>
+
+<div class="panel">
+
+<h2>Latest Video</h2>
+
+<div id="latestVideo">Loading video...</div>
+
+<h2>More Videos</h2>
+
+<div id="videoGrid"></div>
+
+</div>
+
+<div class="subCounter">
+
+Subscribers: <span id="subs">Loading...</span>
+
+</div>
+
+<script src="youtube.js"></script>
+<script src="counter.js"></script>
+<script src="browser.js"></script>
+
+</body>
+</html>
